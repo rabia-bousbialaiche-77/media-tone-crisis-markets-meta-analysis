@@ -4,6 +4,8 @@ Data and code of a PRISMA 2020 review of 108 studies on media tone, investor beh
 
 ![Graphical abstract](output/figures/graphical_abstract.png)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25561311.svg)](https://doi.org/10.5281/zenodo.25561311)
+
 ## Status
 
 Version 1.0.0, 23 December 2026. The review is not registered. Screening and coding were done once, with the assistance of a large language model, under the written criteria. Double screening and double coding are planned, and a later version may correct individual decisions or values. Please cite the version you use.
@@ -63,6 +65,8 @@ Code: MIT. Coded data, tables, figures and documentation: CC BY 4.0. OpenAlex da
 
 ## Cite
 
-Bousbia Laiche, R. (2026). *Media tone and financial markets in crises (2008-2026): coded effect sizes, screening log and code for a systematic review and meta-analysis* (Version 1.0.0) [Data set]. Zenodo. The DOI is shown on the Zenodo page of this repository.
+Bousbia Laiche, R. (2026). *Media tone and financial markets in crises (2008-2026): coded effect sizes, screening log and code for a systematic review and meta-analysis* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25561312
+
+The DOI 10.5281/zenodo.25561311 always leads to the latest version.
 
 Author: Rabia Bousbia Laiche, University of El Oued, Algeria. ORCID [0000-0002-0150-4310](https://orcid.org/0000-0002-0150-4310). Contact: rabia-bousbia.laiche@univ-eloued.dz
