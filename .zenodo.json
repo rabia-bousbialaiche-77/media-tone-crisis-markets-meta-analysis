@@ -1,0 +1,28 @@
+{
+  "title": "Media tone and financial markets in crises (2008-2026): coded effect sizes, screening log and code for a systematic review and meta-analysis",
+  "upload_type": "dataset",
+  "description": "<p>Data and code of a PRISMA 2020 systematic review and meta-analysis on the tone of financial news and markets in crisis regimes, 2008 to 2026. Three databases (Scopus, Web of Science, OpenAlex) gave 444 records; 251 unique records were screened and 108 studies included. The deposit holds the decision and reason for every record, 193 published estimates coded from 22 studies with their source tables, the codebook, the protocol with its log of amendments, the R and Python code, and all tables and figures.</p><p>The review is not registered. Screening and coding were done once, with the assistance of a large language model; double coding is planned and a later version may correct individual values. Fields owned by Scopus and Web of Science are not redistributed, only record identifiers, DOIs and titles.</p>",
+  "creators": [
+    {
+      "name": "Bousbia Laiche, Rabia",
+      "affiliation": "University of El Oued",
+      "orcid": "0000-0002-0150-4310"
+    }
+  ],
+  "keywords": [
+    "media sentiment",
+    "news tone",
+    "financial crises",
+    "stock returns",
+    "volatility",
+    "systematic review",
+    "meta-analysis",
+    "PRISMA 2020",
+    "partial correlation",
+    "robust variance estimation"
+  ],
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "version": "1.0.0",
+  "access_right": "open"
+}

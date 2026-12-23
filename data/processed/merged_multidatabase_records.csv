@@ -1,0 +1,252 @@
+﻿record_id,found_in,doi,title,year,journal,decision
+R001,OpenAlex+Scopus,10.1111/jofi.12027,Sentiment during Recessions,2013,The Journal of Finance,INCLUDE
+R002,OpenAlex+Scopus+WoS,10.1016/j.irfa.2020.101546,Predicting stock returns in the presence of COVID-19 pandemic: The role of health news,2020,International Review of Financial Analysis,INCLUDE
+R003,OpenAlex+Scopus+WoS,10.1016/j.ribaf.2023.101881,"Machine learning sentiment analysis, COVID-19 news and stock market reactions",2023,Research in International Business and Finance,INCLUDE
+R004,OpenAlex+Scopus+WoS,10.1016/j.qref.2022.09.004,The differential influence of social media sentiment on cryptocurrency returns and volatility during COVID-19,2023,The Quarterly Review of Economics and Finance,INCLUDE
+R005,OpenAlex+Scopus+WoS,10.3390/su12166648,Exploring the Initial Impact of COVID-19 Sentiment on US Stock Market Using Big Data,2020,Sustainability,INCLUDE
+R006,OpenAlex+Scopus+WoS,10.1177/1464884912468375,Financial news and market panics in the age of high-frequency sentiment trading algorithms,2013,Journalism,INCLUDE
+R007,OpenAlex+Scopus+WoS,10.1007/s10479-021-04314-7,Financial uncertainty and interest rate movements: is Asian bond market volatility different?,2024,Annals of Operations Research,INCLUDE
+R008,OpenAlex+Scopus,10.1080/17512786.2011.633789,COVERING “FINANCIAL TERRORISM”: The Greek debt crisis in US news media,2012,Journalism Practice,EC2
+R009,OpenAlex,10.5089/9798400256622.001,New Evidence on Spillovers Between Crypto Assets and Financial Markets,2023,IMF Working Paper,EC4
+R010,OpenAlex+Scopus+WoS,10.1016/j.irfa.2021.101896,Media sentiment and short stocks performance during a systemic crisis,2021,International Review of Financial Analysis,INCLUDE
+R011,OpenAlex+WoS,10.3390/math10224255,Using Market News Sentiment Analysis for Stock Market Prediction,2022,Mathematics,EC3
+R012,OpenAlex+Scopus,10.1007/s13278-022-00919-3,Effect of public sentiment on stock market movement prediction during the COVID-19 outbreak,2022,Social Network Analysis and Mining,INCLUDE
+R013,OpenAlex+Scopus+WoS,10.1016/j.najef.2023.101919,Spillover and connectedness among G7 real estate investment trusts: The effects of investor sentiment and global factors,2023,The North American Journal of Economics and Finance,INCLUDE
+R014,OpenAlex+WoS,10.3389/fphy.2022.1023071,Investor herding behavior in social media sentiment,2022,Frontiers in Physics,INCLUDE
+R015,OpenAlex+Scopus,10.1108/jes-09-2022-0486,Twitter sentiment and stock market: a COVID-19 analysis,2023,Journal of Economic Studies,INCLUDE
+R016,OpenAlex+Scopus,10.1007/s11156-021-00971-8,News sentiment and stock market volatility,2021,Review of Quantitative Finance and Accounting,INCLUDE
+R017,OpenAlex+Scopus,10.1002/ijfe.2463,Sentiment indices and stock returns: Evidence from China,2023,International Journal of Finance & Economics,INCLUDE
+R018,OpenAlex+Scopus+WoS,10.1016/j.jebo.2022.02.025,"U.S. banks’ lending, financial stability, and text-based sentiment analysis",2022,Journal of Economic Behavior & Organization,INCLUDE
+R019,OpenAlex,10.1086/674609,It Takes a Regime Shift: Recent Developments in Japanese Monetary Policy through the Lens of the Great Depression,2014,NBER Macroeconomics Annual,EC4
+R020,OpenAlex+Scopus,10.1016/j.irfa.2024.103643,Spillover between investor sentiment and volatility: The role of social media,2024,International Review of Financial Analysis,INCLUDE
+R021,OpenAlex+WoS,,A Review of Communication Scholarship on the Financial Markets and the Financial Media,2014,International journal of communication,INCLUDE
+R022,OpenAlex+Scopus+WoS,10.1186/s40537-022-00591-6,"Comparing traditional news and social media with stock price movements; which comes first, the news or the price change?",2022,Journal of Big Data,INCLUDE
+R023,OpenAlex+Scopus+WoS,10.1002/bse.3450,The impact of ESG news on the volatility of the Portuguese stock market—Does it change during recessions?,2023,Business Strategy and the Environment,INCLUDE
+R024,OpenAlex+Scopus,10.1108/cfri-02-2023-0039,Sectoral risk contagion and quantile network connectedness on Chinese stock sectors after the COVID-19 outbreak,2025,China Finance Review International,INCLUDE
+R025,OpenAlex+Scopus,10.21511/imfi.17(3).2020.28,COVID-19 and investor sentiment influence on the US and European countries sector returns,2020,Investment Management and Financial Innovations,INCLUDE
+R026,OpenAlex+Scopus+WoS,10.1016/j.resourpol.2022.103098,Can gold and bitcoin hedge against the COVID-19 related news sentiment risk? New evidence from a NARDL approach,2022,Resources Policy,INCLUDE
+R027,OpenAlex+Scopus,10.1108/jrf-06-2023-0133,The impact of climate change news on the US stock market,2024,The Journal of Risk Finance,EC3
+R028,OpenAlex+Scopus+WoS,10.1111/j.1475-5661.2011.00434.x,"Making a drama out of a crisis: representing financial failure, or a tragedy in five acts",2011,Transactions of the Institute of British Geographers,EC2
+R029,OpenAlex+Scopus+WoS,10.3390/systems10020024,Analyzing the Stock Exchange Markets of EU Nations: A Case Study of Brexit Social Media Sentiment,2022,Systems,INCLUDE
+R030,OpenAlex,10.1109/access.2021.3101528,Manipulator Detection in Cryptocurrency Markets Based on Forecasting Anomalies,2021,IEEE Access,INCLUDE
+R031,OpenAlex+WoS,10.1016/j.heliyon.2023.e22788,Study on the sentimental influence on Indian stock price,2023,Heliyon,INCLUDE
+R032,OpenAlex+Scopus+WoS,10.1016/j.irfa.2016.05.001,The tone of financial news and the perceptions of stock and CDS traders,2016,International Review of Financial Analysis,INCLUDE
+R033,OpenAlex,10.1109/access.2024.3488363,Leveraging LLMs for Financial News Analysis and Macroeconomic Indicator Nowcasting,2024,IEEE Access,EC2
+R034,OpenAlex+Scopus,10.1016/j.omega.2024.103193,Embracing market dynamics in the post-COVID era: A data-driven analysis of investor sentiment and behavioral characteristics in stock index futures returns,2025,Omega,INCLUDE
+R035,OpenAlex+Scopus,10.1080/1540496x.2024.2404173,Application of Event Study Methodology in the Analysis of Cryptocurrency Returns,2025,Emerging Markets Finance and Trade,INCLUDE
+R036,OpenAlex+Scopus,10.1057/s41599-023-01725-8,"Sentiment and emotion in financial journalism: a corpus-based, cross-linguistic analysis of the effects of COVID",2023,Humanities and Social Sciences Communications,EC2
+R037,OpenAlex,,Herding Behavior in The Stock Market: A Literature Review,2021,International Journal of Social Sciences Review,EC1
+R038,OpenAlex+Scopus+WoS,10.1016/j.iref.2023.07.096,The effect of international media news on the global stock market,2024,International Review of Economics & Finance,INCLUDE
+R039,OpenAlex+Scopus,10.1108/rbf-05-2023-0121,Investigation of herding behavior using machine learning models,2024,Review of Behavioral Finance,INCLUDE
+R040,OpenAlex+WoS,10.3390/math11173675,Media Tone and Stock Price Crash Risk: Evidence from China,2023,Mathematics,EC3
+R041,OpenAlex+Scopus,10.1016/j.irfa.2024.103339,Time-frequency extreme risk spillovers between COVID-19 news-based panic sentiment and stock market volatility in the multi-layer network: Evidence from the RCEP countries,2024,International Review of Financial Analysis,INCLUDE
+R042,OpenAlex+Scopus,10.4018/ijismd.303131,Analysis and Prediction of Healthcare Sector Stock Price Using Machine Learning Techniques,2022,International Journal of Information System Modeling and Design,EC3
+R043,OpenAlex+Scopus,10.1186/s40854-023-00587-y,The game of lies by stock investors in social media: a study based on city lockdowns in China,2024,Financial Innovation,INCLUDE
+R044,OpenAlex+Scopus,10.1016/j.ememar.2024.101234,Does official media sentiment matter for the stock market? Evidence from China,2025,Emerging Markets Review,INCLUDE
+R045,OpenAlex+Scopus,10.1016/j.iref.2024.103745,Multi-media sentiment to systemic risk: Evidence from COVID-19,2025,International Review of Economics & Finance,INCLUDE
+R046,OpenAlex+Scopus,10.1016/j.irfa.2024.103178,Do stress and overstatement in the news affect the stock market? Evidence from COVID-19 news in The Wall Street Journal,2024,International Review of Financial Analysis,INCLUDE
+R047,OpenAlex+Scopus,10.1016/j.najef.2024.102121,Investor sentiment response to COVID-19 outbreak-related news: A sectoral analysis of US firms,2024,The North American Journal of Economics and Finance,INCLUDE
+R048,OpenAlex,10.1371/journal.pone.0306520,Mining the relationship between COVID-19 sentiment and market performance,2024,PLoS ONE,INCLUDE
+R049,OpenAlex+WoS,10.32604/iasc.2023.035906,Analysis of Social Media Impact on Stock Price Movements Using Machine Learning Anomaly Detection,2023,Intelligent Automation & Soft Computing,EC3
+R050,OpenAlex+Scopus,10.1108/mf-02-2022-0065,Covid-19 impact on Latin and Asian stock markets,2023,Managerial Finance,INCLUDE
+R051,OpenAlex+Scopus,10.1007/s42521-021-00045-3,COVID risk narratives: a computational linguistic approach to the econometric identification of narrative risk during a pandemic,2022,Digital Finance,INCLUDE
+R052,OpenAlex,10.52783/eel.v13i1.172,Factors Affecting Stock Market Movements: An Investors Perspective.,2023,,EC4
+R053,OpenAlex+Scopus,10.1080/00036846.2021.2016591,Impact of national media reporting concerning COVID-19 on stock market in China: empirical evidence from a quantile regression,2022,Applied Economics,INCLUDE
+R054,OpenAlex,,Law and Accounting: Did Lehman Brothers Use of Repo 105 Transactions Violate Accounting and Legal Rules?,2013,Journal of Legal Ethical and Regulatory Issues,EC1
+R055,OpenAlex+Scopus,10.1016/j.ribaf.2025.103081,Do stock market quantiles intervene in the transmission of positive and negative shocks in the commodity futures and forex market returns?,2025,Research in International Business and Finance,INCLUDE
+R056,OpenAlex+Scopus,10.1108/ijmf-08-2023-0389,Can institutional investors influence media sentiment?,2024,International Journal of Managerial Finance,INCLUDE
+R057,OpenAlex,10.1109/access.2025.3588385,Hierarchical Structure Estimation of Financial Networks and Sentiment Analysis of Financial News Headlines,2025,IEEE Access,INCLUDE
+R058,OpenAlex,10.1080/08870446.2023.2239279,Unravelling disparity in age-specific acceptance of COVID-19 vaccination: the contextual and psychosocial influences,2023,Psychology and Health,EC2
+R059,OpenAlex+Scopus,10.1177/09722629231159521,Demystifying the Impact of COVID-19 on Structural Volatility of Indian Sectoral Market: A Quantile Regression Analysis,2023,Vision: The Journal of Business Perspective,INCLUDE
+R060,OpenAlex+Scopus+WoS,10.1016/j.gfj.2022.100772,Cross-sector comovements and policy impact in the COVID-19 stock market: A dynamic factor approach,2023,Global Finance Journal,INCLUDE
+R061,OpenAlex,10.24135/afl.v10i.429,IMPACT OF COVID-19 ON CRYPTOCURRENCIES: EVIDENCE ON INFORMATION TRANSMISSION THROUGH ECONOMIC AND FINANCIAL MARKET SENTIMENTS,2021,Applied Finance Letters,INCLUDE
+R062,OpenAlex,10.3389/fpubh.2024.1411345,Examining media’s coverage of COVID-19 vaccines and social media sentiments on vaccine manufacturers’ stock prices,2024,Frontiers in Public Health,INCLUDE
+R063,OpenAlex+Scopus,10.1016/j.jbef.2025.101116,Investor attention and stock markets dynamics: Evidence from the COVID-19 pandemic,2025,Journal of Behavioral and Experimental Finance,INCLUDE
+R064,OpenAlex+Scopus,10.1111/acfi.13313,Does image sentiment of major public emergency affect the stock market performance? New insight from deep learning techniques,2024,Accounting and Finance,INCLUDE
+R065,OpenAlex,10.1108/ec-09-2024-0895,Enhancing real estate prediction with entropy-based pattern analysis and economic sentiment integration,2025,Engineering Computations,EC3
+R066,OpenAlex,10.35536/lje.2023.v28.i2.a4,"Navigating the Economic Landscape in the Asian Pacific: A Study of Climate, Security, and Economic Spillovers across Stock Markets",2023,The Lahore journal of economics,EC3
+R067,OpenAlex+Scopus+WoS,10.1108/ijoem-10-2022-1525,Superposition effect of online news on fintech platforms,2025,International Journal of Emerging Markets,INCLUDE
+R068,OpenAlex,10.1504/ijmcp.2009.023336,Remembering global crises: 'Doing and un-doing history' in narrative and discourse: the German stock market decline (2000 2003),2009,International Journal of Management Concepts and Philosophy,EC2
+R069,OpenAlex+Scopus,10.1108/rbf-04-2025-0140,The evolving influence of news and social media sentiments on Indian sectoral returns during COVID-19: TVP-VAR extended joint connectedness approach,2025,Review of Behavioral Finance,INCLUDE
+R070,OpenAlex,10.55606/optimal.v5i1.6541,AI in Financial Forecasting : Improving Accuracy and Strategy,2025,OPTIMAL Jurnal Ekonomi dan Manajemen,EC1
+R071,OpenAlex+Scopus,10.1080/1540496x.2025.2474720,A News Sentiment Index and Its Asymmetric Effect on Market Liquidity for the Chinese Stock Market,2025,Emerging Markets Finance and Trade,INCLUDE
+R072,OpenAlex+Scopus+WoS,10.1016/j.frl.2021.102397,Investor sentiment and mean-variance relation: Evidence from emerging futures markets,2022,Finance Research Letters,INCLUDE
+R073,OpenAlex+Scopus,10.1108/raf-05-2025-0188,Sentiment analysis of financial news on Bloomberg and its impact on the Euro Stoxx 50,2026,Review of Accounting and Finance,INCLUDE
+R074,OpenAlex,10.58567/jea03040008,The Role of News Sentiments in the Connectedness of GCC Equity Markets,2024,Journal of Economic Analysis,INCLUDE
+R075,OpenAlex+Scopus+WoS,10.1080/1540496x.2023.2199119,The Financial Impact of COVID-19 from the Perspective of Media Coverage: Evidence from China,2023,Emerging Markets Finance and Trade,INCLUDE
+R076,OpenAlex+Scopus,10.22201/fca.24488410e.2021.4583,The Fama-French multifactor model with market and Pandemic news fear sentiments: a test in the Mexican stock markets,2021,Contaduría y Administración,INCLUDE
+R077,OpenAlex+Scopus,10.59072/rper.vi60.69,"The impact of COVID-19 news and investor sentiment in European stock pricing, a regional, country, and economic sector review",2022,Revista Portuguesa de Estudos Regionais,INCLUDE
+R078,OpenAlex,10.24891/fc.27.3.561,The sentiment analysis method in finance: The psychological-financial index,2021,Finance and Credit,EC2
+R079,OpenAlex,,Pay versus Performance in TARP Recipient Firms,2010,Academy of Accounting and Financial Studies journal,EC1
+R080,OpenAlex+Scopus,10.1108/raf-10-2025-0406,The relationship between Twitter uncertainty measures and stock market returns during the COVID-19 crisis,2026,Review of Accounting and Finance,INCLUDE
+R081,OpenAlex,10.35611/jkt.2026.30.5.133,Behavioral Biases in the Korean Foreign Exchange Market during the COVID-19 Recession,2026,Journal of Korea Trade,INCLUDE
+R082,OpenAlex,10.5281/zenodo.19970806,"Quantifying the Mental Health Toll of Economic Crises: Integrating Macroeconomic Indices, Media Sentiment Data, and Mathematical Models of Depression and Anxiety",2026,Zenodo (CERN European Organization for Nuclear Research),EC4
+R083,OpenAlex+Scopus,10.1186/s40854-025-00887-5,Exploring the relationship between bank liquidity risk and the media sentiment index via big data technology: a study during the COVID-19 pandemic and the Russia–Ukraine conflict,2026,Financial Innovation,INCLUDE
+R084,OpenAlex+Scopus,10.1007/s11135-025-02547-3,Analyzing the impact of the sentiment of Covid-19 news on bitcoin through transformer-based models,2026,Quality & Quantity,INCLUDE
+R085,OpenAlex+Scopus,10.31181/dmame8220251600,A Hybrid Framework for Stock-Market Prediction Using COVID-19 Tweets through Nature-Inspired Algorithms and Machine Learning,2025,Decision Making: Applications in Management and Engineering,INCLUDE
+R086,OpenAlex,10.51584/ijrias.2025.100700135,Impact of Global Minimum Tax on Tax Competition and Foreign Direct Investment in Emerging Economies,2025,International Journal of Research and Innovation in Applied Science,EC1
+R087,OpenAlex,10.70864/joae.2025.v13.i6.pp249-258,A COMPARATIVE STUDY ON EFFECT OF COVID-19 ON SELECTED GLOBAL STOCK,2025,Scientific Digest: Journal of Applied Engineering,EC1
+R088,OpenAlex+Scopus,10.1007/s11135-025-02163-1,Can Chinese stock market volatility forecast US news sentiment?,2025,Quality & Quantity,INCLUDE
+R089,OpenAlex,10.5281/zenodo.7718730,Herd behavior in stock markets during COVID' 19 Pandemic: A machine learning approach,2023,Journal of Policy Research,INCLUDE
+R090,OpenAlex,10.55031/mshare.2021.40.cd.9,Identifying social media sentiment trend: Analysis & Comparison of Covid-19 with Global Financial Crisis,2021,,EC4
+R091,OpenAlex,,Evidences of high sensitivity of investors to financial news after crises : cases study of Asian financial crisis and sub-prime,2010,Digital Commons - Lingnan (Lingnan University),EC4
+R092,OpenAlex+Scopus+WoS,10.1016/j.eneco.2021.105140,The role of news sentiment in oil futures returns and volatility forecasting: Data-decomposition based deep learning approach,2021,Energy Economics,EC3
+R093,OpenAlex+Scopus+WoS,10.1111/j.1538-4616.2012.00534.x,The Role of Media for Inflation Forecast Disagreement of Households and Professional Forecasters,2012,"Journal of money, credit and banking",EC2
+R094,OpenAlex+Scopus+WoS,10.1016/j.iref.2021.12.005,"Information spillover effects from media coverage to the crude oil, gold, and Bitcoin markets during the COVID-19 pandemic: Evidence from the time and frequency domains",2022,International Review of Economics & Finance,INCLUDE
+R095,OpenAlex+Scopus+WoS,10.1016/j.jimonfin.2022.102626,Media Sentiment on Monetary Policy: Determinants and Relevance for Inflation Expectations,2022,Journal of International Money and Finance,EC3
+R096,OpenAlex+Scopus+WoS,10.1016/j.resourpol.2021.102400,Do crude oil prices and the sentiment index influence foreign exchange rates differently in oil-importing and oil-exporting countries? A dynamic connectedness analysis,2021,Resources Policy,INCLUDE
+R097,OpenAlex+Scopus+WoS,10.1016/j.knosys.2018.03.004,Estimating the impact of domain-specific news sentiment on financial assets,2018,Knowledge-Based Systems,EC3
+R098,OpenAlex+WoS,10.1155/2022/4646733,An Empirical Study of Macroeconomic Factors and Stock Returns in the Context of Economic Uncertainty News Sentiment Using Machine Learning,2022,Complexity,EC3
+R099,OpenAlex+Scopus+WoS,10.1080/00036846.2020.1763245,Language sentiment in fundamental and noise trading: evidence from crude oil,2020,Applied Economics,EC3
+R100,OpenAlex+Scopus,10.1016/j.eneco.2024.107442,"Time-varying causalities from the COVID-19 media coverage to the dynamic spillovers among the cryptocurrency, the clean energy, and the crude oil",2024,Energy Economics,INCLUDE
+R101,OpenAlex+Scopus+WoS,10.1016/j.qref.2021.08.003,Do news sentiment and the economic uncertainty caused by public health events impact macroeconomic indicators? Evidence from a TVP-VAR decomposition approach,2021,The Quarterly Review of Economics and Finance,INCLUDE
+R102,OpenAlex+Scopus,10.1016/j.eneco.2024.107465,Sentiment and energy price volatility: A nonlinear high frequency analysis,2024,Energy Economics,INCLUDE
+R103,OpenAlex+Scopus+WoS,10.1016/j.eneco.2023.106711,Oil price volatility and new evidence from news and Twitter,2023,Energy Economics,EC3
+R104,OpenAlex+Scopus+WoS,10.1093/imaman/dpz011,Forecasting crude oil futures prices using global macroeconomic news sentiment,2020,IMA Journal of Management Mathematics,EC3
+R105,OpenAlex,10.1093/jahist/jar651,There Will Be Birds: Images of Oil Disasters in the Nineteenth and Twentieth Centuries,2012,Journal of American History,EC2
+R106,OpenAlex+Scopus+WoS,10.1002/fut.21724,"Information Flow, Trading Activity and Commodity Futures Volatility",2016,Journal of Futures Markets,EC3
+R107,OpenAlex+Scopus,10.1108/sef-03-2024-0137,"Interrelations between bitcoin market sentiment, crude oil, gold, and the stock market with bitcoin prices: Vision from the hedging market",2024,Studies in Economics and Finance,EC3
+R108,OpenAlex+Scopus+WoS,10.1016/j.iref.2022.11.016,"News tone, investor sentiment, and liquidity premium",2023,International Review of Economics & Finance,EC3
+R109,OpenAlex,10.62225/2583049x.2023.3.6.4404,A Model for Leveraging AI and Big Data to Predict and Mitigate Financial Risk in African Markets,2023,International Journal of Advanced Multidisciplinary Research and Studies,EC1
+R110,OpenAlex+Scopus+WoS,10.1016/j.ejpoleco.2012.01.004,The Czech National Bank's monetary policy in the media,2012,European Journal of Political Economy,EC2
+R111,OpenAlex+Scopus+WoS,10.1080/00036846.2022.2104804,"Dynamic connectedness between COVID-19 news sentiment, capital and commodity markets",2023,Applied Economics,INCLUDE
+R112,OpenAlex+Scopus,10.1016/j.ecosys.2015.04.006,News on inflation and the epidemiology of inflation expectations in China,2015,Economic Systems,EC2
+R113,OpenAlex+Scopus,10.1016/j.eneco.2024.107967,Can the sentiment of the official media predict the return volatility of the Chinese crude oil futures?,2024,Energy Economics,EC3
+R114,OpenAlex+Scopus,10.1111/jmcb.13144,Measuring Monetary Policy Shocks in Emerging Economies: Evidence from India,2025,"Journal of money, credit and banking",EC1
+R115,OpenAlex,10.11591/ijece.v13i5.pp5696-5706,Stock market prediction of Bangladesh using multivariate long short-term memory with sentiment identification,2023,International Journal of Electrical and Computer Engineering,EC3
+R116,OpenAlex+Scopus+WoS,10.1080/1351847x.2021.1957699,Modeling market fluctuations under investor sentiment with a Hawkes-Contact process,2023,European Journal of Finance,EC3
+R117,OpenAlex,10.1016/j.heliyon.2024.e38761,Navigating Ghana's economic waters: Exploring the impact of Fiscal and Monetary policies on stock market performance,2024,Heliyon,EC1
+R118,OpenAlex+Scopus,10.1016/j.jmacro.2018.04.009,Media coverage and ECB policy-making: Evidence from an augmented Taylor rule,2018,Journal of Macroeconomics,EC2
+R119,OpenAlex+Scopus+WoS,10.3390/su15021690,Heterogeneous Impacts of Policy Sentiment with Different Themes on Real Estate Market: Evidence from China,2023,Sustainability,EC3
+R120,OpenAlex+Scopus,10.1016/j.jce.2026.03.010,Geopolitical turning points and macroeconomic volatility: A bilateral identification strategy,2026,Journal of Comparative Economics,INCLUDE
+R121,OpenAlex+Scopus,10.1016/j.ribaf.2025.102814,"Quantile connectedness among climate policy uncertainty, news sentiment, oil and renewables in China",2025,Research in International Business and Finance,EC3
+R122,OpenAlex+Scopus,10.3390/jrfm15070279,Effects of Multiple Financial News Shocks on Tourism Demand Volatility Modelling and Forecasting,2022,Journal of risk and financial management,EC1
+R123,OpenAlex,10.18488/journal.62.2018.56.146.163,Does Gold Price Lead or Lags Islamic Stock Market and Strategy Commodity Price? A Study from Malaysia,2018,"International Journal of Business, Economics and Management",EC1
+R124,OpenAlex+Scopus,10.1007/s10614-025-11231-5,Measuring Inflation Expectations Using Artificial Intelligence,2026,Computational Economics,EC2
+R125,OpenAlex+Scopus+WoS,10.1016/j.ribaf.2017.07.171,The relationship between media bias and inflation expectations in P.R. China,2018,Research in International Business and Finance,EC2
+R126,OpenAlex+Scopus,10.1016/j.econlet.2024.111987,Media news and market expectations: Insights into the ECB's new data-dependent policy regime,2024,Economics Letters,INCLUDE
+R127,OpenAlex+Scopus+WoS,10.1002/ijfe.2708,How official TV news affect public inflation expectations? Evidence from the Chinese national broadcaster China Central Television,2024,International Journal of Finance & Economics,EC2
+R128,OpenAlex,,Can the News Drive Inflation Expectations?,2022,RePEc: Research Papers in Economics,EC4
+R129,OpenAlex,10.1016/j.eswa.2025.129419,Forecasting crude oil futures price uncertainty: an explainable deep learning framework integrating news sentiment,2025,Expert Systems with Applications,EC3
+R130,OpenAlex,10.1016/j.joitmc.2025.100620,Sentiment index as a predictor of CPI: A lexicon-based approach using economic news data in Vietnam,2025,"Journal of Open Innovation: Technology, Market, and Complexity",EC2
+R131,OpenAlex,,Latin America's deceleration and the exchange rate buffer,2013,,EC4
+R132,OpenAlex,,What Moves the Interest Rate Term Structure,2011,RePEc: Research Papers in Economics,EC4
+R133,OpenAlex+Scopus,10.1016/j.frl.2026.110673,Forecasting oil volatility direction with news: A language model and regime-aware SHAP approach,2026,Finance research letters,EC3
+R134,OpenAlex+Scopus,10.1007/s00181-026-02964-9,Changing inflation perception and the propagation of news shocks,2026,Empirical Economics,EC2
+R135,OpenAlex+Scopus,10.1515/snde-2025-0166,Macro-Financial Shocks and Media Coverage of Commodity Markets: A Time-Varying Spillover Analysis,2026,Studies in Nonlinear Dynamics and Econometrics,INCLUDE
+R136,OpenAlex+Scopus,10.24294/jipd.v7i2.2171,The effectiveness of foreign exchange interventions in Japan,2023,Journal of Infrastructure Policy and Development,EC3
+R137,OpenAlex+Scopus+WoS,10.1002/asmb.2763,Sentiment‐driven mean reversion in the 4/2 stochastic volatility model with jumps,2024,Applied Stochastic Models in Business and Industry,EC3
+R138,OpenAlex+Scopus,10.1080/10168737.2022.2052741,"Change is Inevitable, Progress is Optional: Impact of FED Tapering Announcements on North African Equity Markets",2022,International Economic Journal,INCLUDE
+R139,OpenAlex+Scopus+WoS,10.1002/ijfe.2599,Overconfidence of the chair of the Federal Reserve and market expectations: Evidence based on media coverage,2023,International Journal of Finance & Economics,EC2
+R140,OpenAlex,10.12720/jait.13.2.125-131,A New Framework for Analyzing News in the Financial Markets to Enhance the Investor’s Perception,2022,Journal of Advances in Information Technology,EC3
+R141,OpenAlex,,Application of Open Web API: The Impact of Crude Oil Stocks Change Announcements on Crude Oil Price Volatility,2016,International Journal of Engineering Development and Research,EC3
+R142,OpenAlex+Scopus,10.1016/j.dajour.2026.100735,An integrated predictive analytics framework for carbon price prediction using fuzzy logic and sentiment-driven deep learning,2026,Decision Analytics Journal,EC3
+R143,OpenAlex+Scopus,10.1016/j.econlet.2026.112900,When politics turn volatile: Equity market responses to the Trump–Zelensky confrontation,2026,Economics Letters,INCLUDE
+R144,OpenAlex+Scopus,10.1016/j.najef.2024.102353,How does news-driven monetary policy frictions affect nonperforming loans?--Taking Chinese commercial banks as an example,2025,The North American Journal of Economics and Finance,EC3
+R145,OpenAlex,10.36676/sjmbt.v2.i2.33,Identification of Expected Growth in Crypto Currency,2024,Scientific Journal of Metaverse and Blockchain Technologies,EC1
+R146,OpenAlex,,Crude Oil Price Movement and Volatility Forecasting based on Online News,2017,AIS Electronic Library (AISeL),EC4
+R147,OpenAlex,10.58468/remics.v5i3.298,"ONLINE NEWS SENTIMENT, TRADING VOLUME, INFLATION, AND INVESTOR SENTIMENT IN INDONESIA",2026,Journal Of Resource Management Economics And Business,EC3
+R148,OpenAlex+Scopus,10.3390/jrfm19090666,Investor Sentiment and Sectoral Returns: Behavioural Evidence from Boursa Kuwait,2026,Journal of risk and financial management,EC3
+R149,OpenAlex,10.26714/jodi.v4i1.1180,A Hybrid LSTM with GARCH-MIDAS-X for Modelling IDX Composite Volatility,2026,Journal Of Data Insights,EC1
+R150,OpenAlex,10.5281/zenodo.18937978,Impact of Financial Journalism in Decoding Mathematical Market Trends and Navigating Volatility for Smarter Investing in Nigeria,2026,International Journal of Sub-Saharan African Research,EC3
+R151,OpenAlex+Scopus,10.1007/s41549-025-00118-x,Topic Augmented Media Sentiment Indices (TaMSI): BER (Stellenbosch) Media Sentiment Index,2026,Journal of Business Cycle Research,EC2
+R152,OpenAlex,10.21833/ijaas.2025.12.024,"Prediction of TASI returns using sentiment analysis and hybrid modeling methods: ARIMAX, random forest, and XGBoost",2025,International Journal of ADVANCED AND APPLIED SCIENCES,EC3
+R153,OpenAlex+Scopus,10.1016/j.cbrev.2025.100227,Consumers’ gasoline price expectations: Who reacts to what?,2025,Central Bank Review,EC1
+R154,OpenAlex,10.51200/ljms.v19i1.6084,"ISRAELI-PALESTINIAN CONFLICT, BOYCOTTED PRODUCTS' STOCK SHARES, GEOPOLITICAL RISK, POLICY UNCERTAINTY, AND OIL PRICES NEXUS: EVIDENCE FROM WAVELET-BASED APPROACH",2025,Labuan e-Journal of Muamalat and Society (LJMS),INCLUDE
+R155,OpenAlex+Scopus,10.1080/00036846.2024.2364104,Navigating the hype wave: a generalized economic-mathematical model for managing socio-economic processes in the neural-network economy,2025,Applied Economics,EC3
+R156,OpenAlex,10.3905/jpm.2026.104,A News-Based Approach to Macro Regime Identification and Asset Allocation,2026,The Journal of Portfolio Management,EC3
+R157,OpenAlex,10.5281/zenodo.25130569,ASYMMETRIC EXTERNAL SHOCKS AND LABOR MARKET VULNERABILITIES IN AN EMERGING MARKET ECONOMY,2026,Journal of Economics and Allied Research,EC2
+R158,OpenAlex,10.15575/kubik.v11i2.56052,Modelling IDX Composite Index Return Volatility using A GARCH-MIDAS-X Approach,2026,Kubik: Jurnal Publikasi Ilmiah Matematika,EC1
+R159,OpenAlex,10.1016/j.inteco.2026.100758,Yield shockwaves amid the 2025 German debt brake reckoning,2026,International Economics,INCLUDE
+R160,OpenAlex,10.5281/zenodo.22063853,ANALYSIS OF INVESTMENT OPPORTUNITIES AND CHALLENGES IN INDONESIA'S MINING SECTOR,2026,Zenodo (CERN European Organization for Nuclear Research),EC4
+R161,OpenAlex+Scopus,10.1080/00036846.2026.2695408,Narrative topics and oil,2026,Applied Economics,INCLUDE
+R162,OpenAlex,10.5281/zenodo.20794391,The Information Architecture of Commodity Markets: Quantifying the Predictive Capacity of Global Media Sentiment over Commodity Volatility,2026,Zenodo (CERN European Organization for Nuclear Research),EC4
+R163,OpenAlex,10.1016/j.eswa.2026.133274,Detecting structural changes in the stock market and explaining them through cluster structure embeddings,2026,Expert Systems with Applications,EC1
+R164,OpenAlex,10.5167/uzh-438152,Measuring Inflation Expectations through Narrative Analysis of Financial News,2026,Zurich Open Repository and Archive (University of Zurich),EC4
+R165,OpenAlex,10.5281/zenodo.19818489,Gold Demand Dynamics in India: Integrating Behavioural Finance Theory and Machine Learning for Emerging Market Analysis,2026,International Academic Research Journal of Economics and Finance,EC3
+R166,OpenAlex,10.5281/zenodo.19512633,Media Economics and Investment Behaviour: Assessing the Impact of Channels Television's Financial News Coverage on Nigerian Investors,2026,Zenodo (CERN European Organization for Nuclear Research),EC4
+R167,OpenAlex,10.1093/screen/hjag004,(Im)material abstractions: visions of cryptocurrency in Ivar Veermäe’s The Flood (2018),2026,Screen,EC2
+R168,OpenAlex,10.5281/zenodo.22009554,A Multi-Factor Machine Learning Framework for Gold Price Forecasting and Investment Decision Support,2026,Zenodo (CERN European Organization for Nuclear Research),EC4
+R169,OpenAlex+Scopus,10.7819/rbgn.v28i3.4357,Investor Sentiment Analysis in the Brazilian Market: Empirical Evidence through Technical News,2026,Review of Business Management,EC3
+R170,OpenAlex,,Binary Classification of Exchange Rate Trends Using Logistic Regression,2025,Jurnal Sistem Informasi dan Komputer Terapan Indonesia (JSIKTI),EC1
+R171,OpenAlex+Scopus,10.1080/2573234x.2025.2552440,The sentiment-size nexus: how financial news drives forecasting power across market caps,2026,Journal of Business Analytics,EC3
+R172,OpenAlex,10.1093/pa/gsaf019,Introduction: A record-breaking election,2025,Parliamentary Affairs,EC2
+R173,OpenAlex,10.1093/pa/gsaf013,Conclusion: A time to take stock,2025,Parliamentary Affairs,EC2
+R174,OpenAlex+Scopus,10.32479/ijefi.19724,"Decoding Turkish Lira Volatility Using Natural Language Processing, News and Twitter Sentiment, and Explainable AI",2025,International Journal of Economics and Financial Issues,INCLUDE
+R175,OpenAlex,,Role of Publicly Available Information in Shaping Initial IPO Returns: Insights from India,2025,European Economic Letters (EEL),EC3
+R176,OpenAlex,10.29210/1144600,The united states' threat to saudi arabia over crude oil production cuts in 2022,2025,Jurnal Konseling dan Pendidikan,EC2
+R177,OpenAlex,10.71465/ajbd770,Predicting Financial Crises through Big Data Analytics,2023,American Journal Of Big Data,EC1
+R178,OpenAlex,10.4456/unscript.nz,unscript,2023,Zenodo (CERN European Organization for Nuclear Research),EC4
+R179,OpenAlex,,someone,2023,Zenodo (CERN European Organization for Nuclear Research),EC4
+R180,OpenAlex,,traiin,2023,Zenodo (CERN European Organization for Nuclear Research),EC4
+R181,OpenAlex,,wake up,2023,Zenodo (CERN European Organization for Nuclear Research),EC4
+R182,OpenAlex,,head home,2023,Zenodo (CERN European Organization for Nuclear Research),EC4
+R183,OpenAlex,,i like it,2023,Zenodo (CERN European Organization for Nuclear Research),EC4
+R184,OpenAlex,,be like that,2023,Zenodo (CERN European Organization for Nuclear Research),EC4
+R185,OpenAlex,,listen to your self,2023,Zenodo (CERN European Organization for Nuclear Research),EC4
+R186,OpenAlex,,financial times,2023,Zenodo (CERN European Organization for Nuclear Research),EC4
+R187,OpenAlex,10.4456/statement.nz,keep me smile,2023,Zenodo (CERN European Organization for Nuclear Research),EC4
+R188,OpenAlex,,News Classiﬁcation using Support Vector Machine to Model and Forecast Volatility,2020,Journal of Statistical and Econometric Methods,EC3
+R189,OpenAlex,,MEDIA REPORTS AND INFLATION EXPECTATIONS,2015,,EC4
+R190,OpenAlex,,Interactions between US and UK interest rates and news spillovers:: the impact of the EMU,2009,Brussels economic review,EC1
+R191,Scopus,10.1007/s11156-025-01462-w,ESG migration: Evidence from the Taiwan stock market,2026,Review of Quantitative Finance and Accounting,EC3
+R192,Scopus,10.1002/for.70148,AI-Driven Inflation Forecasting in the Aftermath of COVID-19,2026,Journal of Forecasting,EC2
+R193,Scopus,10.1080/23322039.2026.2684353,Does information entropy drive stock returns? Evidence from Twitter sentiments during the Russia-Ukraine war,2026,Cogent Economics & Finance,INCLUDE
+R194,Scopus,10.20311/stat2026.02.hu0125,The impact of geopolitical news and sentiment on the Hungarian capital and money markets,2026,Statisztikai Szemle,IC4
+R195,Scopus,10.1177/0193841x261513215,Visual Narratives and Derivatives Pricing: Evidence From a Multimodal Large Language Model,2026,Evaluation Review,INCLUDE
+R196,Scopus,10.1080/10242694.2026.2767902,"War risk, news sentiment, and stock market reactions: evidence from international military conflicts",2026,Defence and Peace Economics,INCLUDE
+R197,Scopus,10.1016/j.bdr.2025.100535,A multimodal deep learning framework for constructing a market sentiment index from stock news,2025,Big Data Research,INCLUDE
+R198,Scopus,10.1002/ijfe.3021,Connectedness in exchange rates and news sentiment in the Asia-Pacific region,2025,International Journal of Finance & Economics,INCLUDE
+R199,Scopus,10.1111/eufm.12526,Voting in the Stock Market–Retail Investor Preferences During COVID-19,2025,European Financial Management,EC1
+R200,Scopus,10.1002/ijfe.2989,The S&P 500 sectoral indices responses to economic news sentiment,2025,International Journal of Finance and Economics,EC3
+R201,Scopus,10.1080/23270012.2025.2512518,The impact of social media and the pandemic on stock price prediction,2025,Journal of Management Analytics,INCLUDE
+R202,Scopus,10.1080/23322039.2025.2509620,Sentiment-driven price explosiveness in blue-chip stocks: a Clog-log approach,2025,Cogent Economics & Finance,INCLUDE
+R203,Scopus,10.1080/00036846.2024.2405659,"Time-frequency comovements between news sentiments, Non-fungible tokens, and DeFi assets: evidence from the wavelet analysis",2025,Applied Economics,INCLUDE
+R204,Scopus,10.3390/jrfm17120554,The Application of Machine Learning Techniques to Predict Stock Market Crises in Africa,2024,Journal of Risk and Financial Management,INCLUDE
+R205,Scopus+WoS,10.1016/j.irfa.2023.102962,Economic sentiment and the cryptocurrency market in the post-COVID-19 era,2024,International Review of Financial Analysis,INCLUDE
+R206,Scopus,10.1080/15427560.2022.2138391,Investor Emotions and the Psychodynamics of Asset Pricing Bubbles: A Chinese Perspective,2024,Journal of Behavioral Finance,INCLUDE
+R207,Scopus,10.3390/jrfm16120490,The Emotion Magnitude Effect: Navigating Market Dynamics Amidst Supply Chain Events,2023,Journal of Risk and Financial Management,INCLUDE
+R208,Scopus+WoS,10.1016/j.ememar.2023.101049,"Dynamic connectedness between global commodity sectors, news sentiment, and sub-Saharan African equities",2023,Emerging Markets Review,INCLUDE
+R209,Scopus,10.3390/su142315836,Comparing the Impacts of Sustainability Narratives on American and European Energy Shareholders: A Multi-Event Study Analysing Reactions to News before and during COVID-19,2022,Sustainability,INCLUDE
+R210,Scopus+WoS,10.1016/j.najef.2022.101678,COVID-19 related media sentiment and the yield curve of G-7 economies,2022,The North American Journal of Economics and Finance,INCLUDE
+R211,Scopus+WoS,10.1080/00036846.2021.1973949,Dynamic return and volatility connectedness for dominant agricultural commodity markets during the COVID-19 pandemic era,2022,Applied Economics,INCLUDE
+R212,Scopus+WoS,10.1016/j.jbef.2021.100542,Sentiment and hype of business media topics and stock market returns during the COVID-19 pandemic,2021,Journal of Behavioral and Experimental Finance,INCLUDE
+R213,Scopus+WoS,10.1016/j.pacfin.2021.101563,Return and volatility transmission between emerging markets and US debt throughout the pandemic crisis,2021,Pacific-Basin Finance Journal,INCLUDE
+R214,Scopus,10.1186/s41937-020-00051-z,A daily fever curve for the Swiss economy,2020,Swiss Journal of Economics and Statistics,EC2
+R215,Scopus,10.13106/jafeb.2020.vol7.no3.41,"The effect of corporate governance disclosure on banking performance: Empirical evidence from Iran, Saudi Arabia and Malaysia",2020,"Journal of Asian Finance Economics and Business, 7(3), pp. 41–51",EC1
+R216,Scopus,10.1080/00076791.2018.1440548,Failure to learn from failure: The 2008 mortgage crisis as a déjà vu of the mortgage meltdown of 1994,2019,Business History,EC2
+R217,Scopus+WoS,10.1080/1461670x.2015.1006901,"From AAA to junk: Credit rating agencies as news sources in the Irish print-media during the economic crisis, 2008–2013",2016,Journalism Studies,EC2
+R218,Scopus,,Shock waves of political risk on the stock market: The case of Korean companies in the U.S,2015,"Development and Society, 44(1), pp. 143–165",INCLUDE
+R219,Scopus+WoS,10.15581/003.27.36002,The media reputation of Spain during the global financial crisis,2014,Communication and Society,EC2
+R220,Scopus,10.1080/17530350.2012.660790,"SUBMARINE TELEGRAPHS, TELEGRAPH NEWS, AND THE GLOBAL FINANCIAL CRISIS OF 1873",2012,Journal of Cultural Economy,EC2
+R221,Scopus,,Crude oil news tone and futures market returns: An integrated approach based on large language models and domain-specific lexicons,2026,Journal of Management Sciences in China,EC3
+R222,Scopus,10.1016/j.eneco.2021.105325,"When Pep comes calling, the oil market answers: The effect of football player transfer movements on abnormal fluctuations in oil price futures",2021,Energy Economics,EC3
+R223,Scopus,,Forecasting Food Inflation using News-based Sentiment Indicators,2021,Reserve Bank of India Occasional Papers,EC2
+R224,Scopus,10.1016/j.eneco.2018.03.017,Does OPEC news sentiment influence stock returns of energy firms in the United States?,2019,Energy Economics,EC3
+R225,Scopus+WoS,10.1016/j.econlet.2011.12.086,"Bank of Canada communication, media coverage, and financial market reactions",2012,Economics Letters,EC3
+R226,WoS,10.1016/j.jbef.2022.100747,Nonlinear nexus between cryptocurrency returns and COVID-19 news sentiment,2022,Journal of Behavioral and Experimental Finance,INCLUDE
+R227,WoS,10.1016/j.iref.2018.01.006,Investor sentiment and evaporating liquidity during the financial crisis,2018,International Review of Economics & Finance,EC1
+R228,WoS,10.1080/00036846.2016.1259754,The importance of fear: investor sentiment and stock market returns,2017,Applied Economics,EC1
+R229,WoS,10.1002/fut.22010,The quantile dependence of commodity futures markets on news sentiment,2019,Journal of Futures Markets,INCLUDE
+R230,WoS,10.1016/j.resourpol.2022.102868,"Public attention, oil and gold markets during the COVID-19: Evidence from time-frequency analysis",2022,Resources Policy,EC1
+R231,WoS,10.1080/00036846.2023.2167926,The spillover of media sentiment on the sukuk bonds during COVID-19 pandemic,2024,Applied Economics,INCLUDE
+R232,WoS,10.1016/j.ribaf.2022.101783,International taxation sentiment and COVID-19 crisis,2022,Research in International Business and Finance,EC2
+R233,WoS,10.1016/j.jbankfin.2014.09.006,News sentiment in the gold futures market,2014,Journal of Banking & Finance,INCLUDE
+R234,WoS,10.1016/j.irfa.2021.101727,Feedback trading in retail-dominated assets: Evidence from the gold bullion coin market,2021,International Review of Financial Analysis,EC1
+R235,WoS,10.1007/s11042-022-14216-w,An efficient hybrid stock trend prediction system during COVID-19 pandemic based on stacked-LSTM and news sentiment analysis,2023,Multimedia Tools and Applications,EC4
+R236,WoS,10.3389/fpsyg.2022.1040171,Does media sentiment affect stock prices? Evidence from China's STAR market,2022,Frontiers in Psychology,INCLUDE
+R237,WoS,10.1186/s40854-022-00430-w,Exploring the asymmetric effect of COVID-19 pandemic news on the cryptocurrency market: evidence from nonlinear autoregressive distributed lag approach and frequency domain causality,2023,Financial Innovation,INCLUDE
+R238,WoS,10.1016/j.irfa.2019.02.001,The tone and readability of the media during the financial crisis: Evidence from pre-IPO media coverage,2019,International Review of Financial Analysis,EC2
+R239,WoS,10.3389/fpsyg.2022.899466,Predicting Organization Performance Changes: A Sequential Data-Based Framework,2022,Frontiers in Psychology,EC1
+R240,WoS,10.1016/j.jfs.2021.100963,Risk spillovers and interconnectedness between systemically important institutions,2022,Journal of Financial Stability,INCLUDE
+R241,WoS,10.1080/15427560.2023.2256910,Connectedness of Agricultural Commodities Futures Returns: Do News Media Sentiments Matter?,2025,Journal of Behavioral Finance,EC3
+R242,WoS,10.1016/j.eneco.2021.105319,The importance of extreme shock: Examining the effect of investor sentiment on the crude oil futures market,2021,Energy Economics,EC1
+R243,WoS,10.1016/j.jebo.2020.05.022,Central bank communication in the media and investor sentiment,2020,Journal of Economic Behavior & Organization,INCLUDE
+R244,WoS,10.1016/j.econmod.2021.105635,Does news tone help forecast oil?,2021,Economic Modelling,EC3
+R245,WoS,10.1016/j.irfa.2018.02.005,Does social network sentiment influence the relationship between the S&P 500 and gold returns?,2018,International Review of Financial Analysis,EC3
+R246,WoS,10.1016/j.tre.2020.101900,Contagion risk between the shipping freight and stock markets: Evidence from the recent US-China trade war,2020,Transportation Research Part E: Logistics and Transportation Review,EC1
+R247,WoS,10.1016/j.pacfin.2016.07.001,News sentiment and jumps in energy spot and futures markets,2017,Pacific-Basin Finance Journal,EC3
+R248,WoS,10.1109/access.2021.3124802,Forecasting Crude Oil Price Using Event Extraction,2021,IEEE Access,EC3
+R249,WoS,10.1016/j.resourpol.2021.102061,"The impact of COVID-19 news, panic and media coverage on the oil and gold prices: An ARDL approach",2021,Resources Policy,INCLUDE
+R250,WoS,10.1108/rbf-09-2016-0060,News and social media emotions in the commodity market,2017,Review of Behavioral Finance,EC3
+R251,WoS,10.1016/j.iref.2015.10.042,"Investor response to public news, sentiment and institutional trading in emerging markets: A review",2015,International Review of Economics & Finance,EC3

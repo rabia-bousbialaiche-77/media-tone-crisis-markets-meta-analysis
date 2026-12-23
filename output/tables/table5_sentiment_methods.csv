@@ -1,0 +1,8 @@
+sentiment_method,articles,citations_openalex,share_pct
+Ready_made_index,46,1592,42.6
+Lexicon,23,2036,21.3
+Classical_ML,18,168,16.7
+Deep_learning_LLM,12,374,11.1
+Human_or_event_coding,6,47,5.6
+Search_volume,2,411,1.9
+Not_applicable,1,41,0.9

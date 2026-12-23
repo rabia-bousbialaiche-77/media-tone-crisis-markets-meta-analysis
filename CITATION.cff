@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite them as below."
+type: dataset
+title: "Media tone and financial markets in crises (2008-2026): coded effect sizes, screening log and code for a systematic review and meta-analysis"
+authors:
+  - family-names: "Bousbia Laiche"
+    given-names: "Rabia"
+    orcid: "https://orcid.org/0000-0002-0150-4310"
+    affiliation: "University of El Oued"
+version: "1.0.0"
+date-released: "2026-12-23"
+license: CC-BY-4.0
+keywords:
+  - media sentiment
+  - news tone
+  - financial crises
+  - stock returns
+  - volatility
+  - systematic review
+  - meta-analysis
+  - PRISMA 2020
+  - partial correlation
+  - robust variance estimation

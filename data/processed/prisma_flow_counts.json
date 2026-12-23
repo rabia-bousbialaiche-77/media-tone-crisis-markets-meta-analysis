@@ -1,0 +1,57 @@
+{
+  "search_date": "2026-12-22",
+  "identified": {
+    "OpenAlex": 195,
+    "OpenAlex_block1": 92,
+    "OpenAlex_block2": 103,
+    "Scopus": 156,
+    "Scopus_block1_protocol_string": 96,
+    "Scopus_block2_amendment_A1": 60,
+    "WoS": 93,
+    "WoS_block1_protocol_string": 53,
+    "WoS_block2_amendment_A1": 40,
+    "total": 444
+  },
+  "duplicates": {
+    "within_OpenAlex": 5,
+    "within_Scopus": 14,
+    "within_WoS": 11,
+    "across_databases": 163,
+    "total": 193
+  },
+  "screened": 251,
+  "excluded": {
+    "EC1": 28,
+    "EC2": 33,
+    "EC3": 54,
+    "EC4": 27,
+    "IC4": 1
+  },
+  "excluded_total": 143,
+  "included": 108,
+  "source_of_included": {
+    "OpenAlex+Scopus": 44,
+    "OpenAlex+Scopus+WoS": 23,
+    "Scopus": 13,
+    "OpenAlex": 10,
+    "WoS": 9,
+    "Scopus+WoS": 6,
+    "OpenAlex+WoS": 3
+  },
+  "meta_module": {
+    "pending_full_text": 0,
+    "read_not_eligible": 48,
+    "design_not_convertible": 27,
+    "coded_baseline": 18,
+    "full_text_not_accessible": 11,
+    "coded_sensitivity": 4
+  },
+  "v1_included_now_excluded": 49,
+  "v1_excluded_now_included": 5,
+  "only_in": {
+    "OpenAlex": 10,
+    "Scopus": 13,
+    "WoS": 9
+  },
+  "in_all_three": 23
+}
