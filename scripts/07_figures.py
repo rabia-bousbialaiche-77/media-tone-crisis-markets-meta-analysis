@@ -17,17 +17,21 @@ f, ax = plt.subplots(figsize=(7.2, 7.0)); ax.set_xlim(-.5,101); ax.set_ylim(0,10
 def box(x,y,w,h,t,fc="white"):
     ax.add_patch(FancyBboxPatch((x,y),w,h,boxstyle="round,pad=0,rounding_size=0.8",fc=fc,ec=INK,lw=.9)); ax.text(x+1.6,y+h/2,t,va="center",ha="left",fontsize=7.6,linespacing=1.45,color=INK)
 def arr(a,b): ax.annotate("",xy=b,xytext=a,arrowprops=dict(arrowstyle="-|>",lw=.9,color=INK,shrinkA=0,shrinkB=0))
-for y,h,t in [(77,21,"Identification"),(31,42,"Screening"),(2,25,"Included")]:
+for y,h,t in [(77,21,"Identification"),(41,34,"Screening"),(2,36,"Included")]:
     ax.add_patch(plt.Rectangle((0,y),4,h,fc=PAPER,ec="none")); ax.text(2,y+h/2,t,rotation=90,ha="center",va="center",fontsize=8,fontweight="bold",color=INK)
 box(7,77,44,21,f"Records identified (n = {i['total']})\n  (search block 1 + block 2)\n  Scopus: {i['Scopus_block1_protocol_string']} + {i['Scopus_block2_amendment_A1']}\n  OpenAlex: {i['OpenAlex_block1']} + {i['OpenAlex_block2']}\n  Web of Science: {i['WoS_block1_protocol_string']} + {i['WoS_block2_amendment_A1']}")
 box(57,80,43,15,f"Duplicates removed (n = {d['total']})\n  within Scopus: {d['within_Scopus']}\n  within OpenAlex: {d['within_OpenAlex']}\n  within Web of Science: {d['within_WoS']}\n  across databases: {d['across_databases']}")
-box(7,57,44,10,f"Records screened on title,\nabstract and keywords (n = {F['screened']})")
-box(57,50,43,25,f"Records excluded (n = {F['excluded_total']})\n  EC1, no media construct: {e['EC1']}\n  EC2, no market outcome: {e['EC2']}\n  EC3, no crisis regime: {e['EC3']}\n  EC4, not a peer-reviewed\n  journal article: {e['EC4']}\n  IC4, full text not in English: {e['IC4']}")
-box(7,33,44,12,f"Studies in the review and\nbibliometric corpus (n = {F['included']})",PALE)
-box(57,32,43,14,f"Not entered in the meta-analysis:\n  design not convertible: {m['design_not_convertible']}\n  read, no codable tone estimate: {m['read_not_eligible']}\n  full text not obtained: {m['full_text_not_accessible']}")
+ti = F["excluded_total"]-e["IC4"]; el = F["screened"]-ti; so = el-m["design_not_convertible"]; na = m["full_text_not_accessible"]
+box(7,62,44,9,f"Records screened on title,\nabstract and keywords (n = {F['screened']})")
+box(57,56.5,43,20,f"Records excluded (n = {ti})\n  EC1, no media construct: {e['EC1']}\n  EC2, no market outcome: {e['EC2']}\n  EC3, no crisis regime: {e['EC3']}\n  EC4, not a peer-reviewed\n  journal article: {e['EC4']}")
+box(7,43.5,44,11,f"Eligible on abstract (n = {el})\n  Full texts sought: {so}\n  Full texts read: {so-na}")
+box(57,42.5,43,11,f"Full texts not obtained: {na}\nExcluded at full text (n = {e['IC4']})\n  IC4, text not in English: {e['IC4']}")
+box(7,28.5,44,8,f"Studies in the review and\nbibliometric corpus (n = {F['included']})",PALE)
+box(57,24.5,43,14,f"Not entered in the meta-analysis:\n  design not convertible: {m['design_not_convertible']}\n  read, no codable tone estimate: {m['read_not_eligible']}\n  full text not obtained: {na}")
+assert el-e["IC4"]==F["included"] and so-na==m["read_not_eligible"]+m["coded_baseline"]+m["coded_sensitivity"]+e["IC4"]
 E = pd.read_csv(T/"meta_effects_computed.csv"); b = E[E.sensitivity_flag.fillna("").isin(["","supervised_tone"])]; r = b[b.outcome_category=="Returns"]; v = b[b.outcome_category=="Volatility"]
-box(7,5,44,17,f"Baseline meta-analysis: {b.study_id.nunique()} studies\n  Returns: {r.study_id.nunique()} studies, {len(r)} estimates\n  Volatility: {v.study_id.nunique()} studies, {len(v)} estimates\nSensitivity only: {m['coded_sensitivity']} further studies","#F8E6BF")
-for a,c in [((29,77),(29,67)),((29,57),(29,45)),((29,33),(29,22)),((51,87.5),(57,87.5)),((51,62),(57,62)),((51,39),(57,39))]: arr(a,c)
+box(7,3.5,44,17,f"Baseline meta-analysis: {b.study_id.nunique()} studies\n  Returns: {r.study_id.nunique()} studies, {len(r)} estimates\n  Volatility: {v.study_id.nunique()} studies, {len(v)} estimates\nSensitivity only: {m['coded_sensitivity']} further studies","#F8E6BF")
+for a,c in [((29,77),(29,71)),((29,62),(29,54.5)),((29,43.5),(29,36.5)),((29,28.5),(29,20.5)),((51,87.5),(57,87.5)),((51,66.5),(57,66.5)),((51,49),(57,49)),((51,32),(57,32))]: arr(a,c)
 save(f,"fig1_prisma_2020_flow")
 
 # Figure 2
@@ -55,7 +59,7 @@ save(f,"fig4_channels_methods_outcomes")
 
 S = pd.read_csv(T/"meta_overall_summary.csv"); B = pd.read_csv(T/"meta_publication_bias_fat_pet_peese.csv"); RB = pd.read_csv(T/"meta_robustness.csv").set_index("model")
 L = pd.read_csv(T/"meta_leave_one_out.csv"); C = pd.read_csv(T/"meta_within_study_regime_contrast.csv"); G = pd.read_csv(T/"meta_study_aggregates.csv")
-E["sensitivity_flag"] = E.sensitivity_flag.fillna("")
+E["sensitivity_flag"] = E.sensitivity_flag.fillna(""); L["model"] = L.model.str.replace("Zhang et al.", "Zhang, F., et al."); G["study"] = G.study.str.replace("Zhang et al.", "Zhang, F., et al.")
 def ci(m_, l, h): return f"{num(m_)} [{num(l)}, {num(h)}]"
 def diamond(x, y, s, h=.38): x.fill([s.ci_lb, s.pooled_r, s.ci_ub, s.pooled_r], [y, y+h, y, y-h], fc=GOLD, ec=INK, lw=.7, zorder=5)
 def pval(p): return "p < 0.001" if p < .001 else f"p = {p:.3f}"
@@ -97,19 +101,19 @@ def spec(x, base, items, o, title, lim):
     n = len(items)+2; diamond(x, n-1, base, .33); lab = ["Baseline"]; q = L[L.outcome == o]
     x.scatter(q.pooled_r, np.full(len(q), n-2), s=14, marker="|", color=NAVY, lw=1); lab.append(f"Leaving out one study at a time ({len(q)} runs)"); tx = [(n-1, base.p_value), (n-2, None)]
     for i_, (l, key) in enumerate(items):
-        v_ = RB.loc[key]; y_ = n-3-i_; sig = v_.p_value < .05
-        x.hlines(y_, v_.ci_lb, v_.ci_ub, color=NAVY, lw=1); x.scatter(v_.pooled_r, y_, s=24, marker="o", fc=NAVY if sig else "white", ec=NAVY, lw=1, zorder=3); lab.append(f"{l} ({int(v_.n_studies)})"); tx.append((y_, v_.p_value))
-    for y_, p_ in tx: x.text(1.01, y_, pval(p_) if p_ is not None else f"p = {q.p_value.min():.3f} to {q.p_value.max():.3f}", transform=x.get_yaxis_transform(), va="center", fontsize=6.6)
+        v_ = RB.loc[key]; y_ = n-3-i_; sig = v_.p_value < .05; low = v_.df_satt < 4
+        x.hlines(y_, v_.ci_lb, v_.ci_ub, color=GREY if low else NAVY, lw=1); x.scatter(v_.pooled_r, y_, s=24, marker="o", fc=GREY if low else NAVY if sig else "white", ec=GREY if low else NAVY, lw=1, zorder=3); lab.append(f"{l} ({int(v_.n_studies)})"); tx.append((y_, -1 if low else v_.p_value))
+    for y_, p_ in tx: x.text(1.01, y_, "df < 4" if p_ == -1 else pval(p_) if p_ is not None else (f"p = {q.p_value.min():.3f} to {q.p_value.max():.3f}" if (q.df_satt >= 4).all() else f"df < 4 in {(q.df_satt < 4).sum()} runs"), transform=x.get_yaxis_transform(), va="center", fontsize=6.6)
     x.set_yticks(range(n)[::-1], lab); x.set_ylim(-.7, n-.4); x.set_xlim(*lim); x.set_title(title)
-f, a = plt.subplots(2, 1, figsize=(5.15, 6.4), gridspec_kw=dict(height_ratios=[17, 7], hspace=.24))
-spec(a[0], S.iloc[0], [("Without Taffler et al. (2024)", "Returns, without Taffler et al. (quarterly, at most 14 observations)"), ("Without Karoubi and Seeballack (2026)", "Returns, without Karoubi and Seeballack (tone direction inferred)"), ("Karoubi and Seeballack (2026) sign reversed", "Returns, Karoubi and Seeballack sign reversed"), ("Without tone learned from market reactions", "Returns, without market-supervised tone"), ("Without both flagged sources", "Returns, without both flagged sources"),
-  ("Same period", "Returns, contemporaneous"), ("Same period, without Taffler et al. (2024)", "Returns, contemporaneous, without Taffler et al."), ("Tone first", "Returns, predictive (tone precedes return)"), ("Tone first, adding Chen et al. (2022)", "Returns, predictive, adding Chen et al. (N from calendar)"), ("Tone first, adding conditional lags", "Returns, predictive, adding conditional lags (Lee, Smales)"), ("Equities only", "Returns, equities only"), ("Regression estimates only", "Returns, regression estimates only"), ("Exact degrees of freedom only", "Returns, exact df only"), ("Within-study correlation 0.3", "Returns, rho = 0.3"), ("Within-study correlation 0.8", "Returns, rho = 0.8")], "Returns", "a  Returns: timing and the sign of one study matter most", (-.11, .33))
+f, a = plt.subplots(2, 1, figsize=(5.15, 6.9), gridspec_kw=dict(height_ratios=[19, 7], hspace=.22))
+spec(a[0], S.iloc[0], [("Without Taffler et al. (2024)", "Returns, without Taffler et al. (quarterly, at most 14 observations)"), ("Without tone learned from market reactions", "Returns, without market-supervised tone"), ("Without either of these two", "Returns, without Taffler et al. and market-supervised tone"), ("Adding Karoubi and Seeballack (2026)", "Returns, adding Karoubi and Seeballack (interaction only)"), ("Adding the same study, sign reversed", "Returns, adding Karoubi and Seeballack with sign reversed"),
+  ("Same period", "Returns, contemporaneous"), ("Same period, without Taffler et al. (2024)", "Returns, contemporaneous, without Taffler et al."), ("Tone first", "Returns, predictive (tone precedes return)"), ("Tone first, adding Chen et al. (2022)", "Returns, predictive, adding Chen et al. (N from calendar)"), ("Tone first, adding conditional lags", "Returns, predictive, adding conditional lags (Lee, Smales)"), ("Equities only", "Returns, equities only"), ("Regression estimates only", "Returns, regression estimates only"), ("Exact degrees of freedom only", "Returns, exact df only"), ("Approximated df set to N minus 2", "Returns, approximated df set to N - 2"), ("Approximated df, deduction doubled", "Returns, approximated df with twice the deduction"), ("Within-study correlation 0.3", "Returns, rho = 0.3"), ("Within-study correlation 0.8", "Returns, rho = 0.8")], "Returns", "a  Returns: always positive, close to zero when tone comes first", (-.11, .33))
 spec(a[1], S.iloc[1], [("Adding Hsu et al. (2021) and Guo (2025)", "Volatility, adding Hsu et al. and Guo (N from calendar)"), ("Adding also Bai et al. (2025)", "Volatility, adding Hsu et al., Guo and Bai et al."), ("Regression estimates only", "Volatility, regression estimates only"), ("Within-study correlation 0.3", "Volatility, rho = 0.3"), ("Within-study correlation 0.8", "Volatility, rho = 0.8")], "Volatility", "b  Volatility: always negative, on the edge of significance", (-.14, .06))
-a[1].set_xticks([-.12, -.08, -.04, 0, .04]); a[1].set_xlabel("Pooled partial correlation, 95% interval"); f.legend(handles=[Line2D([], [], marker="o", ls="", mfc=NAVY, mec=NAVY, ms=5, label="Interval excludes zero"), Line2D([], [], marker="o", ls="", mfc="white", mec=NAVY, ms=5, label="Interval includes zero"), Line2D([], [], marker="D", ls="", mfc=GOLD, mec=INK, ms=5, label="Baseline and its 95% interval")], loc="lower center", bbox_to_anchor=(.4, .005), ncol=3, handletextpad=.3)
+a[1].set_xticks([-.12, -.08, -.04, 0, .04]); a[1].set_xlabel("Pooled partial correlation, 95% interval"); f.legend(handles=[Line2D([], [], marker="o", ls="", mfc=NAVY, mec=NAVY, ms=5, label="Interval excludes zero"), Line2D([], [], marker="o", ls="", mfc="white", mec=NAVY, ms=5, label="Interval includes zero"), Line2D([], [], marker="o", ls="", mfc=GREY, mec=GREY, ms=5, label="Fewer than 4 df"), Line2D([], [], marker="D", ls="", mfc=GOLD, mec=INK, ms=5, label="Baseline and its 95% interval")], loc="lower center", bbox_to_anchor=(.4, -.01), ncol=2, handletextpad=.3)
 save(f, "fig7_specification_plot")
 
 # Figure 8: timing of tone (one mark per published estimate)
-X = E[(E.outcome_category == "Returns") & (E.sensitivity_flag != "N_not_reported")]; rng = np.random.default_rng(2026)
+X = E[(E.outcome_category == "Returns") & (~E.sensitivity_flag.isin(["N_not_reported", "interaction_only"]))]; rng = np.random.default_rng(2026)
 f, ax = plt.subplots(figsize=(7.2, 3.2)); ax.axvline(0, color=INK, lw=.7)
 gr = [(X[(X.horizon == "Contemporaneous")], "Returns, contemporaneous", "Tone and return in\nthe same period"), (X[(X.horizon == "Predictive") & (X.sensitivity_flag == "")], "Returns, predictive (tone precedes return)", "Tone precedes\nthe return"), (X[X.sensitivity_flag == "conditional_lag"], "Returns, predictive, adding conditional lags (Lee, Smales)", "Adding lags conditional\non same-day tone")]
 for i_, (q, key, l) in enumerate(gr):
@@ -125,12 +129,12 @@ save(f, "fig8_timing_of_tone")
 
 # Figure 9: funnel plots on Fisher's z
 f, a = plt.subplots(1, 2, figsize=(7.2, 3.2), gridspec_kw=dict(wspace=.28))
-for x, q, s, t, k, top, lim in [(a[0], r, S.iloc[0], "a  Returns", 0, .48, (-.9, 2.1)), (a[1], v, S.iloc[1], "b  Volatility", 2, .165, (-.45, .5))]:
+for x, q, s, t, k, top, lim in [(a[0], r, S.iloc[0], "a  Returns", 0, .48, (-.9, 2.1)), (a[1], v, S.iloc[1], "b  Volatility", 3, .165, (-.45, .5))]:
     g_ = np.linspace(0, top, 50); x.fill_betweenx(g_, s.pooled_z-1.96*g_, s.pooled_z+1.96*g_, color=PAPER, lw=0, zorder=0)
     for reg in ("Mixed", "Crisis", "Tranquil"):
         mk, fc = MARK[reg]
         w = q[q.regime_state == reg]; x.scatter(w.yi, w.sei, s=17, marker=mk, fc=fc, ec="white", lw=.4, alpha=.9, label={"Mixed": "Mixed sample"}.get(reg, reg+" regime"), zorder=3)
-    x.axvline(0, color=INK, lw=.7); x.axvline(s.pooled_z, color=GOLD, lw=1.6, label="Pooled effect"); x.set_ylim(top, -.004*top/.165); x.set_xlim(*lim); x.set_xlabel("Effect of more positive tone (Fisher's z)"); x.set_title(f"{t}: slope p = {B.FAT_p[k]:.2f}")
+    x.axvline(0, color=INK, lw=.7); x.axvline(s.pooled_z, color=GOLD, lw=1.6, label="Pooled effect"); x.set_ylim(top, -.004*top/.165); x.set_xlim(*lim); x.set_xlabel("Effect of more positive tone (Fisher's z)"); x.set_title(f"{t}: slope {num(B.FAT_slope[k], 2)}, {B.FAT_df[k]:.1f} df")
 a[0].text(1.02, .37, "Taffler et al. (2024)", fontsize=7)
 a[0].set_ylabel("Standard error"); f.legend(*a[1].get_legend_handles_labels(), loc="lower center", bbox_to_anchor=(.5, -.09), ncol=4, handletextpad=.3); save(f, "fig9_funnel_plot")
 

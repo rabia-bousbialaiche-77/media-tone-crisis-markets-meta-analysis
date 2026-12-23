@@ -139,7 +139,7 @@ Following **Stanley & Doucouliagos (2012)** and **Havránek et al. (2020)** (*Jo
 
 ---
 
-## 8. Amendments made during the review (22 December 2026)
+## 8. Amendments made during the review (A1 to A15 on 22 December, A16 to A21 on 23 December 2026)
 
 | No. | Change | Reason | Made after seeing results? |
 | :--- | :--- | :--- | :--- |
@@ -158,3 +158,9 @@ Following **Stanley & Doucouliagos (2012)** and **Havránek et al. (2020)** (*Jo
 | A13 | The 41 studies left at full-text assessment were read. One entered the baseline (Taffler et al., 2024), two entered sensitivity checks (Chen et al., 2022; Guo, 2025), 29 held no codable tone estimate, one uses an event-study design and seven full texts could not be obtained | Completion of the full-text stage | Yes, the pooled results on 14 return studies existed. The coding rules were not changed, and the pooled results are given with and without Taffler et al. (2024) |
 | A14 | One study (R194) excluded because its full text is in Hungarian (IC4). Titles and abstracts had been in English | Found at full-text reading | Yes. Its only codable estimate, for volatility, was seen before the exclusion |
 | A15 | Studies that do not report N enter sensitivity checks only, with N derived from the sample dates. Quarterly added to the frequency codes | Three such studies | The rule was first used for Hsu et al. (2021), in the first round |
+| A16 | Studies whose only model interacts tone with a continuous variable enter sensitivity checks only. Karoubi and Seeballack (2026) moved out of the baseline, which now holds 17 studies and 149 estimates | Comment on the manuscript: the coefficient is conditional and the direction of the scale is unconfirmed | Yes. The pooled return correlation falls from 0.122 to 0.100. Both are reported |
+| A17 | p-values with fewer than four Satterthwaite degrees of freedom are not printed in any table; degrees of freedom added to the tables | The rule had been applied to the moderators only | Yes |
+| A18 | Added: step-function selection model on one aggregate per study, funnel regressions without Taffler et al. (2024), joint removal of Taffler et al. (2024) and market-supervised tone, and two changes of the deduction behind approximated degrees of freedom | Comment on the manuscript | Yes, exploratory |
+| A19 | Added: contrasts inside single studies for timing (Lee, 2020; Liebmann et al., 2016; Smales, 2014) and for polarity (García, 2013; Taffler et al., 2024; Smales, 2014) | The contrasts between studies are confounded by design | Yes, exploratory |
+| A20 | Propositions reworded: P2 compares negative with positive tone, P3 has a direction, timing (P6) is separated from causal identification (P7) | Comment on the manuscript | Yes |
+| A21 | The study excluded for its language (R194) is counted at the full-text stage of the flow diagram. A sheet for recoding the effect sizes added for the second coder | PRISMA 2020; two-coder extraction | Not applicable |

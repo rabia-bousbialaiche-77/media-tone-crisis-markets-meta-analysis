@@ -22,7 +22,7 @@ for (v in c("sample_n","df","stat_value","beta_coef","beta_se","effect_sign_stan
 
 t_raw <- with(d, ifelse(stat_type %in% c("t_stat","z_stat"), stat_value,
               ifelse(stat_type == "beta_se", beta_coef / beta_se,
-              ifelse(stat_type == "p_value", sign(beta_coef) * qt(stat_value / 2, df, lower.tail = FALSE), NA))))
+              ifelse(stat_type == "p_value", sign(beta_coef) * suppressWarnings(qt(stat_value / 2, df, lower.tail = FALSE)), NA))))
 r_raw <- ifelse(d$stat_type == "r_corr", d$stat_value, t_raw / sqrt(t_raw^2 + d$df))
 d$t_equiv <- t_raw * d$effect_sign_standardized
 d$pcc <- r_raw * d$effect_sign_standardized
@@ -50,7 +50,9 @@ summ <- function(x, label, rho = RHO) {
     I2_between = 100*s[1]/(sum(s)+typ), Q = f$QE, Q_p = f$QEp)
 }
 RA <- subset(d, outcome_category == "Returns")
-RK <- subset(RA, sensitivity_flag != "N_not_reported")
+RI <- subset(RA, sensitivity_flag != "N_not_reported")    # with the interaction-only estimate of Karoubi and Seeballack
+RK <- subset(RI, sensitivity_flag != "interaction_only")
+RX <- subset(RI, sensitivity_flag != "conditional_lag")
 R  <- subset(RK, sensitivity_flag != "conditional_lag")   # lagged tone from models that also hold same-day tone
 VA <- subset(d, outcome_category == "Volatility")
 V  <- subset(VA, sensitivity_flag == "")
@@ -59,6 +61,9 @@ main <- rbind(summ(R, "Returns, baseline"), summ(V, "Volatility, baseline"))
 write.csv(main, "output/tables/meta_overall_summary.csv", row.names = FALSE); print(main, digits = 3)
 
 # Robustness
+# dfalt recomputes z and its variance after changing the residual df of estimates whose df is approximated
+dfalt <- function(x, g) { a <- x$df_basis == "approx" & x$stat_type != "r_corr"
+  nd <- ifelse(a, g(x$sample_n, x$df), x$df); x$yi[a] <- atanh(x$t_equiv[a] / sqrt(x$t_equiv[a]^2 + nd[a])); x$vi <- 1 / (nd - 1); x$sei <- sqrt(x$vi); x }
 rob <- list(summ(R, "Returns, rho = 0.3", .3), summ(R, "Returns, rho = 0.8", .8),
   summ(subset(R, sensitivity_flag == ""), "Returns, without market-supervised tone"),
   summ(subset(R, stat_type != "r_corr"), "Returns, regression estimates only"),
@@ -70,26 +75,28 @@ rob <- list(summ(R, "Returns, rho = 0.3", .3), summ(R, "Returns, rho = 0.8", .8)
   summ(subset(R, study_id != "R206" & horizon == "Contemporaneous"), "Returns, contemporaneous, without Taffler et al."),
   summ(subset(R, horizon == "Contemporaneous"), "Returns, contemporaneous"),
   summ(subset(R, asset_class == "Equities"), "Returns, equities only"),
-  summ(subset(R, study_id != "R143"), "Returns, without Karoubi and Seeballack (tone direction inferred)"),
-  summ(transform(R, yi = ifelse(study_id == "R143", -yi, yi)), "Returns, Karoubi and Seeballack sign reversed"),
-  summ(subset(R, study_id != "R143" & sensitivity_flag == ""), "Returns, without both flagged sources"),
+  summ(RX, "Returns, adding Karoubi and Seeballack (interaction only)"),
+  summ(transform(RX, yi = ifelse(study_id == "R143", -yi, yi)), "Returns, adding Karoubi and Seeballack with sign reversed"),
+  summ(subset(R, study_id != "R206" & sensitivity_flag == ""), "Returns, without Taffler et al. and market-supervised tone"),
+  summ(dfalt(R, function(n, df) n - 2), "Returns, approximated df set to N - 2"),
+  summ(dfalt(R, function(n, df) pmax(n - 2 * (n - df), 5)), "Returns, approximated df with twice the deduction"),
   summ(V, "Volatility, rho = 0.3", .3), summ(V, "Volatility, rho = 0.8", .8),
   summ(subset(VA, sensitivity_flag != "common_regressor"), "Volatility, adding Hsu et al. and Guo (N from calendar)"),
   summ(VA, "Volatility, adding Hsu et al., Guo and Bai et al."),
   summ(subset(V, stat_type != "r_corr"), "Volatility, regression estimates only"))
-rob <- do.call(rbind, rob); write.csv(rob, "output/tables/meta_robustness.csv", row.names = FALSE); print(rob[,c(1:4,7:11)], digits = 3)
+rob <- do.call(rbind, rob); write.csv(rob, "output/tables/meta_robustness.csv", row.names = FALSE); print(rob[,c(1:4,7:11)], digits = 3, row.names = FALSE)
 
 loo <- do.call(rbind, lapply(list(Returns = R, Volatility = V), function(x) do.call(rbind, lapply(unique(x$study_id), function(s) {
   o <- summ(subset(x, study_id != s), paste("without", x$lab[x$study_id == s][1])); cbind(outcome = x$outcome_category[1], o) }))))
-write.csv(loo, "output/tables/meta_leave_one_out.csv", row.names = FALSE); print(loo[,c("outcome","model","pooled_r","ci_lb","ci_ub","p_value")], digits = 3)
+write.csv(loo, "output/tables/meta_leave_one_out.csv", row.names = FALSE); print(loo[,c("outcome","model","pooled_r","ci_lb","ci_ub","df_satt","p_value")], digits = 3, row.names = FALSE)
 
 # Funnel asymmetry on Fisher's z
-bias <- do.call(rbind, lapply(list(Returns = R, `Returns (no supervised tone)` = subset(R, sensitivity_flag == ""), Volatility = V), function(x) {
+bias <- do.call(rbind, lapply(list(Returns = R, `Returns (no supervised tone)` = subset(R, sensitivity_flag == ""), `Returns (without Taffler et al.)` = subset(R, study_id != "R206"), Volatility = V), function(x) {
   p <- fitmv(x, ~ sei); q <- fitmv(x, ~ vi)
   a <- coef_test(p, vcov = "CR2", cluster = x$study_id); b <- coef_test(q, vcov = "CR2", cluster = x$study_id)
   u <- lm(yi ~ 1, weights = 1/vi, data = x); uc <- coef_test(u, vcov = "CR2", cluster = x$study_id)
   data.frame(k = nrow(x), m = length(unique(x$study_id)), PET_z = a$beta[1], PET_p = a$p_Satt[1], PET_df = a$df_Satt[1],
-    FAT_slope = a$beta[2], FAT_p = a$p_Satt[2], FAT_df = a$df_Satt[2], PEESE_z = b$beta[1], PEESE_p = b$p_Satt[1], UWLS_z = uc$beta, UWLS_p = uc$p_Satt) }))
+    FAT_slope = a$beta[2], FAT_p = a$p_Satt[2], FAT_df = a$df_Satt[2], PEESE_z = b$beta[1], PEESE_p = b$p_Satt[1], PEESE_df = b$df_Satt[1], UWLS_z = uc$beta, UWLS_p = uc$p_Satt, UWLS_df = uc$df_Satt) }))
 bias <- cbind(sample = rownames(bias), bias)
 write.csv(bias, "output/tables/meta_publication_bias_fat_pet_peese.csv", row.names = FALSE); print(bias, digits = 3, row.names = FALSE)
 
@@ -118,9 +125,39 @@ con <- do.call(rbind, lapply(split(S, paste(S$outcome_category, S$study_id)), fu
 write.csv(con, "output/tables/meta_within_study_regime_contrast.csv", row.names = FALSE); print(con, digits = 3, row.names = FALSE)
 
 # Study-level aggregates for the forest plots
-agg <- do.call(rbind, lapply(list(R, V), function(x) { x <- x[, names(d)]
+aggf <- function(x) { x <- x[, names(d)]
   e <- escalc(measure = "GEN", yi = yi, vi = vi, data = x); V0 <- vcalc(vi, cluster = study_id, subgroup = sample_id, obs = effect_id, data = x, rho = RHO)
   a <- aggregate(e, cluster = study_id, V = V0)
-  data.frame(outcome = a$outcome_category, study = a$lab, k = as.integer(table(x$study_id)[a$study_id]), z = as.numeric(a$yi), se = sqrt(a$vi), n = a$sample_n) }))
+  data.frame(outcome = a$outcome_category, study = a$lab, k = as.integer(table(x$study_id)[a$study_id]), z = as.numeric(a$yi), se = sqrt(a$vi), n = a$sample_n) }
+agg <- rbind(aggf(R), aggf(V))
 write.csv(agg, "output/tables/meta_study_aggregates.csv", row.names = FALSE); print(agg, digits = 3)
+
+# Step-function selection model on one aggregate per study (steps at one-sided p = 0.025)
+sel <- do.call(rbind, lapply(list(
+    list("Returns", aggf(R), "greater"),
+    list("Returns (no supervised tone)", aggf(subset(R, sensitivity_flag == "")), "greater"),
+    list("Returns (without Taffler et al.)", aggf(subset(R, study_id != "R206")), "greater"),
+    list("Volatility", aggf(V), "less")), function(L) {
+  u <- rma(z, sei = se, data = L[[2]], method = "ML"); m <- selmodel(u, type = "stepfun", steps = .025, alternative = L[[3]])
+  data.frame(sample = L[[1]], studies = u$k, z_unadjusted = u$beta[1], lb_unadj = u$ci.lb, ub_unadj = u$ci.ub, tau2_unadj = u$tau2,
+    z_adjusted = m$beta[1], lb_adj = m$ci.lb, ub_adj = m$ci.ub, p_adj = m$pval, tau2_adj = m$tau2, delta = m$delta[2], delta_lb = m$ci.lb.delta[2], delta_ub = m$ci.ub.delta[2],
+    LRT = m$LRT, LRT_p = m$LRTp, k_significant = sum(pnorm(L[[2]]$z / L[[2]]$se, lower.tail = L[[3]] == "less") < .025)) }))
+write.csv(sel, "output/tables/meta_selection_model.csv", row.names = FALSE); print(sel, digits = 3, row.names = FALSE)
+
+# Within-study contrasts with both estimates from the same study
+# avg: mean of a set of estimates and its variance (0.6 within sample). The two sides are treated as independent, which overstates the error of a difference
+avg <- function(y) c(mean(y$yi), (if (nrow(y) == 1) y$vi else sum(vcalc(vi, cluster = study_id, subgroup = sample_id, obs = effect_id, data = y, rho = RHO))) / nrow(y)^2, nrow(y))
+pair <- function(x, type, A, B) { a <- avg(A); b <- avg(B); e <- a[1] - b[1]; s <- sqrt(a[2] + b[2])
+  data.frame(contrast = type, study = x$lab[1], k_first = a[3], k_second = b[3], z_first = a[1], z_second = b[1], diff = e, se = s, p = 2 * pnorm(-abs(e / s))) }
+tim <- do.call(rbind, lapply(c("R005", "R032", "R233"), function(s) { x <- subset(RK, study_id == s)
+  if (s == "R005") x <- subset(x, sub(".*\\((.*)\\).*", "\\1", sub("\\. .*", "", notes)) %in% sub(".*\\((.*)\\).*", "\\1", sub("\\. .*", "", x$notes[x$horizon == "Predictive"])))
+  if (s == "R233") x <- subset(x, grepl("Table 2 col (2|4)", notes))
+  pair(x, "Same period minus next period", subset(x, horizon == "Contemporaneous"), subset(x, horizon == "Predictive")) }))
+pol <- do.call(rbind, lapply(c("R001", "R206", "R233"), function(s) { x <- subset(R, study_id == s & tone_polarity != "net")
+  pair(x, "Negative minus positive tone", subset(x, tone_polarity == "negative"), subset(x, tone_polarity == "positive")) }))
+wit <- rbind(tim, pol); write.csv(wit, "output/tables/meta_within_study_timing_polarity.csv", row.names = FALSE); print(wit, digits = 3, row.names = FALSE)
+rc <- subset(con, outcome == "Returns"); w <- 1 / rc$se^2; cat("Fixed-effect mean of the regime contrasts:", sum(w * rc$diff) / sum(w), "se", 1 / sqrt(sum(w)), "weights", round(100 * w / sum(w), 1), "\n")
+w <- w[-3]; rr <- rc[-3, ]; cat("Without IPO returns:", sum(w * rr$diff) / sum(w), "se", 1 / sqrt(sum(w)), "\n")
+u <- rma(diff, sei = se, data = rc, method = "REML", test = "knha"); write.csv(data.frame(model = c("fixed", "fixed_without_IPO", "random"), mean = c(sum(1/rc$se^2*rc$diff)/sum(1/rc$se^2), sum(w*rr$diff)/sum(w), u$beta[1]), se = c(1/sqrt(sum(1/rc$se^2)), 1/sqrt(sum(w)), u$se), p = c(NA, NA, u$pval)), "output/tables/meta_regime_contrast_means.csv", row.names = FALSE)
+cat("Random effects:", u$beta[1], "se", u$se, "tau2", u$tau2, "p", u$pval, "\n")
 cat("R", as.character(getRversion()), "metafor", as.character(packageVersion("metafor")), "clubSandwich", as.character(packageVersion("clubSandwich")), "\n")

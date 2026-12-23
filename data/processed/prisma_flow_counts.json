@@ -42,9 +42,9 @@
     "pending_full_text": 0,
     "read_not_eligible": 48,
     "design_not_convertible": 27,
-    "coded_baseline": 18,
+    "coded_baseline": 17,
     "full_text_not_accessible": 11,
-    "coded_sensitivity": 4
+    "coded_sensitivity": 5
   },
   "v1_included_now_excluded": 49,
   "v1_excluded_now_included": 5,

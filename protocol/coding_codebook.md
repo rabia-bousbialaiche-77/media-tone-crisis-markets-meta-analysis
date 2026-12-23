@@ -20,7 +20,7 @@ This codebook defines every field required in `data/processed/meta_analysis_codi
 | `frequency` | Categorical | `Intraday`, `Daily`, `Weekly`, `Monthly`, `Quarterly` |
 | `endogeneity_control` | Binary (`0`/`1`) | `1` if study employs IV/2SLS, DiD, high-frequency event identification, or structural VAR/exogenous shock; `0` otherwise |
 | `sample_n` | Integer | Number of observations ($N$) in the regression/test |
-| `df` | Integer | Degrees of freedom ($N - k - 1$); if unreported, approximate as $N - 10$ and flag |
+| `df` | Integer | Degrees of freedom ($N - k - 1$); if unreported, approximate as $N - 10$, or subtract the parameters that the model description lists, and flag |
 | `stat_type` | Categorical | `t_stat`, `z_stat`, `r_corr`, `beta_se`, `F_stat`, `p_value` (exact two-sided p with the sign of the coefficient) |
 | `stat_value` | Float | Raw reported test statistic (signed so positive = expected directional effect, or raw sign documented in `effect_direction`) |
 | `beta_coef` | Float | Raw regression coefficient (optional if `t_stat` is reported) |
@@ -32,7 +32,7 @@ This codebook defines every field required in `data/processed/meta_analysis_codi
 | `horizon` | Categorical | `Predictive` (tone measured before the outcome), `Contemporaneous` |
 | `tone_polarity` | Categorical | `net`, `negative`, `positive` |
 | `df_basis` | Categorical | `exact` (from reported N and parameters), `approx` (reconstructed; the note says how) |
-| `sensitivity_flag` | Categorical | empty (baseline), `N_not_reported` or `common_regressor` (sensitivity only), `supervised_tone` (baseline, dropped in one check), `conditional_lag` (lagged tone from a model that also holds same-day tone, used in one check) |
+| `sensitivity_flag` | Categorical | empty (baseline), `N_not_reported`, `common_regressor` or `interaction_only` (sensitivity only), `supervised_tone` (baseline, dropped in one check), `conditional_lag` (lagged tone from a model that also holds same-day tone, used in one check) |
 | `sample_id` | String | Estimates with the same value share observations and are treated as correlated; different values mark disjoint samples |
 
 ## Rules
@@ -42,3 +42,4 @@ This codebook defines every field required in `data/processed/meta_analysis_codi
 3. Record the table, column and row of every estimate in `notes`.
 4. If N is not reported, derive it from the sample dates and set `sensitivity_flag` to `N_not_reported`. If r and t are both reported, the degrees of freedom follow from them (`df_basis` = `approx`).
 5. A second coder repeats the coding from the source tables without seeing the first coder's values.
+6. If the only model interacts tone with a continuous variable, set `sensitivity_flag` to `interaction_only`. Models with separate tone coefficients per regime are not affected.
